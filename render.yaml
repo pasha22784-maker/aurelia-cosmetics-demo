@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: aurelia-botanics-demo
+    runtime: docker
+    plan: free
+    healthCheckPath: /

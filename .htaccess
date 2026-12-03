@@ -1,0 +1,12 @@
+# Shared Hosting Root Guard & Rewrite (for InfinityFree / cPanel htdocs)
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Block direct HTTP access to backend code, SQLite DB & scripts
+    RewriteRule ^(app|database)/ - [F,L]
+    RewriteRule ^(.*\.sqlite|README\.md|start_demo\.bat|Dockerfile)$ - [F,L]
+
+    # Route storefront & static assets cleanly into public/
+    RewriteCond %{REQUEST_URI} !^/public/
+    RewriteRule ^(.*)$ public/$1 [L]
+</IfModule>

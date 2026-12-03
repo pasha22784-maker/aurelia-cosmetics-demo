@@ -1,0 +1,6 @@
+database/*.sqlite
+public/assets/uploads/*
+!public/assets/uploads/.gitkeep
+aurelia_infinityfree_upload.zip
+.DS_Store
+Thumbs.db
