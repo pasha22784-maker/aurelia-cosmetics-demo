@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title><?= e($pageTitle ?? 'Aurelia Botanics') ?></title>
   <link rel="stylesheet" href="/assets/css/luxury.css">
+  <link rel="stylesheet" href="/assets/css/tour.css">
 </head>
 <body>
 
@@ -273,6 +274,12 @@
     </div>
   </div>
 
+  <button id="tour-launch-fab" type="button" class="tour-launch-fab" onclick="startAureliaTour(true)">
+    <span>▶</span>
+    <span>Watch Pitch Tour</span>
+  </button>
+
   <script src="/assets/js/app.js"></script>
+  <script src="/assets/js/tour.js"></script>
 </body>
 </html>

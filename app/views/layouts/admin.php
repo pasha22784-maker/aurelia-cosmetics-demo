@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title><?= e($pageTitle ?? 'Admin Console') ?> — Aurelia Botanics</title>
   <link rel="stylesheet" href="/assets/css/admin.css">
+  <link rel="stylesheet" href="/assets/css/tour.css">
 </head>
 <body>
 <div class="admin-shell">
@@ -79,5 +80,6 @@
     </div>
   </div>
 </div>
+<script src="/assets/js/tour.js"></script>
 </body>
 </html>

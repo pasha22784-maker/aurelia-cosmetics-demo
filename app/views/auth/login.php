@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Universal Login — Aurelia Botanics</title>
   <link rel="stylesheet" href="/assets/css/luxury.css">
+  <link rel="stylesheet" href="/assets/css/tour.css">
   <style>
     .auth-tabs { display: flex; gap: 8px; margin-bottom: 18px; border-bottom: 1px solid #EAE0D5; padding-bottom: 12px; flex-wrap: wrap; }
     .auth-tab {
@@ -21,7 +22,7 @@
   </style>
 </head>
 <body style="padding-bottom:0;">
-  <div style="min-height:100vh;display:grid;place-items:center;padding:24px;background:linear-gradient(135deg,#FAF7F2,#F3E5E3);">
+  <div style="min-height:100vh;display:grid;place-items:start center;padding:28px 24px 180px;background:linear-gradient(135deg,#FAF7F2,#F3E5E3);">
     <div style="width:100%;max-width:960px;display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));gap:24px;align-items:stretch;">
 
       <!-- Left: Universal Sign In / Customer Register -->
@@ -172,5 +173,6 @@
       document.getElementById('u-pass').value = 'Demo@123';
     }
   </script>
+  <script src="/assets/js/tour.js"></script>
 </body>
 </html>
